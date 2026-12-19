@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+# 비밀 값: 절대 커밋하지 않음
+.env
+.env.*
+!.env.example
+# 운영용 kill switch 파일
+KILL_SWITCH
